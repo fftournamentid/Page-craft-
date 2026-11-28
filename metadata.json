@@ -1,0 +1,6 @@
+{
+  "name": "PageCraft Studio",
+  "description": "Fast, 100% client-side bulk page resizer and Image to PDF studio built for KDP book creators and everyday PDF workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
